@@ -6,10 +6,10 @@ interface SectionProps {
 
 
 
-function Section({title, children}: SectionProps){
+function Section({title, children}: SectionProps) {
     return (
-        <section>
-            <h2>{title}</h2>
+        <section className="p-5">
+            <h2 className="mb-5 text-2xl">{title}</h2>
             {children}
         </section>
     )

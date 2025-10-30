@@ -97,13 +97,12 @@ const product = {
   
   
 <UserProfileCard user={user} onEdit={() => alert('Show edit')}>
-  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. A, iure nulla tempore officiis non impedit, cupiditate dolore totam doloremque quo nesciunt modi quae vel fugit eius cum obcaecati similique quidem.</p>
-
- <div className="text-sm text-gray-500">
-    Last login: 2 hours ago
-  </div>
+  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. A, iure.</p>
 
 </UserProfileCard>
+<div className="text-sm text-gray-500">
+    Last login: 2 hours ago
+  </div>
 
 </Section>
 
